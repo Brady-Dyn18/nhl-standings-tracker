@@ -1,7 +1,7 @@
 {
-  "run_time": "2026-11-28T15:33:44.508093Z",
+  "run_time": "2026-11-29T15:35:54.874054Z",
   "first_run_date": "2026-11-24",
-  "days_with_success": 5,
+  "days_with_success": 6,
   "items": 32,
   "new_today": [],
   "gone_today": [],
@@ -12,5 +12,5 @@
       "count": 32
     }
   ],
-  "latest_data_date": "2026-11-28"
+  "latest_data_date": "2026-11-29"
 }
