@@ -1,3 +1,4 @@
+
 name: Daily NHL standings
 
 on:
@@ -11,6 +12,7 @@ on:
         type: string
 
 permissions:
+  actions: write
   contents: write
   issues: write
 
@@ -43,3 +45,8 @@ jobs:
           git add data/raw data/history.csv data/status.json
           git diff --cached --quiet || git commit -m "Update NHL standings for $(date -u +%F)"
           git push
+      - name: Trigger Pages deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run pages.yml --repo "$GH_REPO" --ref main
