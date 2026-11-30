@@ -1,9 +1,12 @@
-const CACHE = 'nhl-tracker-v5';
+const CACHE = 'nhl-tracker-v6';
 const APP_SHELL = ['./', './index.html', './browse.html', './trends.html', './common.js', './app.js', './browse.js', './trends.js', './styles.css', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 
-self.addEventListener('install', event => event.waitUntil(
-  caches.open(CACHE).then(cache => cache.addAll(APP_SHELL))
-));
+self.addEventListener('install', event => {
+  self.skipWaiting();
+  event.waitUntil(
+    caches.open(CACHE).then(cache => cache.addAll(APP_SHELL))
+  );
+});
 
 self.addEventListener('activate', event => event.waitUntil(
   caches.keys()
