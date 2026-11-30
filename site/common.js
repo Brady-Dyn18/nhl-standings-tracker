@@ -8,8 +8,8 @@ function parseCSV(text) {
     if (char === '"' && quoted && next === '"') { cell += '"'; i += 1; }
     else if (char === '"') quoted = !quoted;
     else if (char === ',' && !quoted) { row.push(cell); cell = ''; }
-    else if ((char === '\n' || char === '\r') && !quoted) {
-      if (char === '\r' && next === '\n') i += 1;
+    else if ((char === String.fromCharCode(10) || char === String.fromCharCode(13)) && !quoted) {
+      if (char === String.fromCharCode(13) && next === String.fromCharCode(10)) i += 1;
       row.push(cell); cell = '';
       if (row.some(value => value !== '')) rows.push(row);
       row = [];
@@ -21,7 +21,11 @@ function parseCSV(text) {
 }
 
 async function loadData() {
-  const [statusResponse, historyResponse] = await Promise.all([fetch(`${DATA_BASE}status.json`), fetch(`${DATA_BASE}history.csv`)]);
+  const cacheBust = `?v=${Date.now()}`;
+  const [statusResponse, historyResponse] = await Promise.all([
+    fetch(`${DATA_BASE}status.json${cacheBust}`, { cache: 'no-store' }),
+    fetch(`${DATA_BASE}history.csv${cacheBust}`, { cache: 'no-store' }),
+  ]);
   if (!statusResponse.ok || !historyResponse.ok) throw new Error('Data files are not available yet. Run the pipeline once.');
   return { status: await statusResponse.json(), rows: parseCSV(await historyResponse.text()) };
 }
