@@ -703,3 +703,35 @@ date,item_id,item,source,conference,division,conference_rank,division_rank,wildc
 2026-12-17,VGK,Vegas Golden Knights,nhl-standings,Western,Pacific,4,2,0,7,35,19,8,8,46,0.657143,122,107,15,OT,2,20262027,https://assets.nhle.com/logos/nhl/svg/VGK_light.svg
 2026-12-17,WPG,Winnipeg Jets,nhl-standings,Western,Central,8,6,3,15,36,17,14,5,39,0.541667,111,114,-3,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/WPG_light.svg
 2026-12-17,WSH,Washington Capitals,nhl-standings,Eastern,Metropolitan,11,5,5,22,31,18,13,0,36,0.580645,115,103,12,W,5,20262027,https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg
+2026-12-18,ANA,Anaheim Ducks,nhl-standings,Western,Pacific,10,3,0,20,36,17,16,3,37,0.513889,133,134,-1,W,2,20262027,https://assets.nhle.com/logos/nhl/svg/ANA_light.svg
+2026-12-18,BOS,Boston Bruins,nhl-standings,Eastern,Atlantic,7,5,2,15,34,19,14,1,39,0.573529,118,105,13,L,1,20262027,https://assets.nhle.com/logos/nhl/svg/BOS_light.svg
+2026-12-18,BUF,Buffalo Sabres,nhl-standings,Eastern,Atlantic,9,6,3,18,34,16,13,5,37,0.544118,108,113,-5,W,3,20262027,https://assets.nhle.com/logos/nhl/svg/BUF_light.svg
+2026-12-18,CAR,Carolina Hurricanes,nhl-standings,Eastern,Metropolitan,1,1,0,1,34,26,5,3,55,0.808824,138,70,68,L,1,20262027,https://assets.nhle.com/logos/nhl/svg/CAR_light.svg
+2026-12-18,CBJ,Columbus Blue Jackets,nhl-standings,Eastern,Metropolitan,13,7,7,26,33,15,17,1,31,0.469697,87,106,-19,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg
+2026-12-18,CGY,Calgary Flames,nhl-standings,Western,Pacific,13,6,7,24,36,14,18,4,32,0.444444,91,129,-38,OT,2,20262027,https://assets.nhle.com/logos/nhl/svg/CGY_light.svg
+2026-12-18,CHI,Chicago Blackhawks,nhl-standings,Western,Central,15,8,9,31,34,12,20,2,26,0.382353,83,132,-49,L,6,20262027,https://assets.nhle.com/logos/nhl/svg/CHI_light.svg
+2026-12-18,COL,Colorado Avalanche,nhl-standings,Western,Central,3,2,0,6,34,21,9,4,46,0.676471,131,94,37,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/COL_light.svg
+2026-12-18,DAL,Dallas Stars,nhl-standings,Western,Central,6,4,1,10,33,20,11,2,42,0.636364,101,88,13,L,2,20262027,https://assets.nhle.com/logos/nhl/svg/DAL_light.svg
+2026-12-18,DET,Detroit Red Wings,nhl-standings,Eastern,Atlantic,16,8,10,30,34,12,17,5,29,0.426471,89,106,-17,W,2,20262027,https://assets.nhle.com/logos/nhl/svg/DET_light.svg
+2026-12-18,EDM,Edmonton Oilers,nhl-standings,Western,Pacific,1,1,0,2,37,25,8,4,54,0.72973,135,101,34,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/EDM_light.svg
+2026-12-18,FLA,Florida Panthers,nhl-standings,Eastern,Atlantic,4,2,0,8,35,20,10,5,45,0.642857,115,101,14,OT,2,20262027,https://assets.nhle.com/logos/nhl/svg/FLA_light.svg
+2026-12-18,LAK,Los Angeles Kings,nhl-standings,Western,Pacific,14,7,8,28,32,14,16,2,30,0.46875,94,103,-9,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/LAK_light.svg
+2026-12-18,MIN,Minnesota Wild,nhl-standings,Western,Central,2,1,0,4,36,23,7,6,52,0.722222,126,92,34,W,2,20262027,https://assets.nhle.com/logos/nhl/svg/MIN_light.svg
+2026-12-18,MTL,Montréal Canadiens,nhl-standings,Eastern,Atlantic,6,4,1,13,35,17,12,6,40,0.571429,101,104,-3,W,2,20262027,https://assets.nhle.com/logos/nhl/svg/MTL_light.svg
+2026-12-18,NJD,New Jersey Devils,nhl-standings,Eastern,Metropolitan,2,2,0,3,35,26,9,0,52,0.742857,143,98,45,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/NJD_light.svg
+2026-12-18,NSH,Nashville Predators,nhl-standings,Western,Central,7,5,2,12,34,17,10,7,41,0.602941,110,105,5,L,1,20262027,https://assets.nhle.com/logos/nhl/svg/NSH_light.svg
+2026-12-18,NYI,New York Islanders,nhl-standings,Eastern,Metropolitan,10,4,4,19,34,15,12,7,37,0.544118,98,99,-1,L,1,20262027,https://assets.nhle.com/logos/nhl/svg/NYI_light.svg
+2026-12-18,NYR,New York Rangers,nhl-standings,Eastern,Metropolitan,8,3,0,17,35,18,15,2,38,0.542857,99,108,-9,L,1,20262027,https://assets.nhle.com/logos/nhl/svg/NYR_light.svg
+2026-12-18,OTT,Ottawa Senators,nhl-standings,Eastern,Atlantic,3,1,0,5,36,22,9,5,49,0.680556,116,97,19,OT,2,20262027,https://assets.nhle.com/logos/nhl/svg/OTT_light.svg
+2026-12-18,PHI,Philadelphia Flyers,nhl-standings,Eastern,Metropolitan,12,6,6,25,36,13,17,6,32,0.444444,96,116,-20,W,3,20262027,https://assets.nhle.com/logos/nhl/svg/PHI_light.svg
+2026-12-18,PIT,Pittsburgh Penguins,nhl-standings,Eastern,Metropolitan,14,8,8,27,35,14,18,3,31,0.442857,107,119,-12,OT,1,20262027,https://assets.nhle.com/logos/nhl/svg/PIT_light.svg
+2026-12-18,SEA,Seattle Kraken,nhl-standings,Western,Pacific,12,5,6,23,33,15,13,5,35,0.530303,112,118,-6,OT,1,20262027,https://assets.nhle.com/logos/nhl/svg/SEA_light.svg
+2026-12-18,SJS,San Jose Sharks,nhl-standings,Western,Pacific,11,4,5,21,38,17,18,3,37,0.486842,110,145,-35,W,3,20262027,https://assets.nhle.com/logos/nhl/svg/SJS_light.svg
+2026-12-18,STL,St. Louis Blues,nhl-standings,Western,Central,8,6,3,14,36,18,14,4,40,0.555556,118,119,-1,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/STL_light.svg
+2026-12-18,TBL,Tampa Bay Lightning,nhl-standings,Eastern,Atlantic,5,3,0,11,34,19,11,4,42,0.617647,108,104,4,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/TBL_light.svg
+2026-12-18,TOR,Toronto Maple Leafs,nhl-standings,Eastern,Atlantic,15,7,9,29,36,12,18,6,30,0.416667,104,119,-15,L,1,20262027,https://assets.nhle.com/logos/nhl/svg/TOR_light.svg
+2026-12-18,UTA,Utah Mammoth,nhl-standings,Western,Central,5,3,0,9,37,20,13,4,44,0.594595,121,122,-1,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/UTA_light.svg
+2026-12-18,VAN,Vancouver Canucks,nhl-standings,Western,Pacific,16,8,10,32,37,7,28,2,16,0.216216,96,162,-66,L,2,20262027,https://assets.nhle.com/logos/nhl/svg/VAN_light.svg
+2026-12-18,VGK,Vegas Golden Knights,nhl-standings,Western,Pacific,4,2,0,7,35,19,8,8,46,0.657143,122,107,15,OT,2,20262027,https://assets.nhle.com/logos/nhl/svg/VGK_light.svg
+2026-12-18,WPG,Winnipeg Jets,nhl-standings,Western,Central,9,7,4,16,36,17,14,5,39,0.541667,111,114,-3,W,1,20262027,https://assets.nhle.com/logos/nhl/svg/WPG_light.svg
+2026-12-18,WSH,Washington Capitals,nhl-standings,Eastern,Metropolitan,11,5,5,22,32,18,14,0,36,0.5625,116,107,9,L,1,20262027,https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg
